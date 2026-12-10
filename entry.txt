@@ -1,0 +1,1 @@
+By end-2027, I expect AI agents to custody 1%+ of all bitcoin in self-custodied wallets, and at least one agent to move $100M+ on-chain in a single transaction no human signs.
